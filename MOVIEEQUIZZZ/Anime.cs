@@ -18,7 +18,7 @@
             InitializeComponent();
         }
         int Dugaar = 1;
-        string Asuult = "Дүрийн нэрийг таагаарай";
+        string Asuult = "Дүрийн нэрийг тааж чадах уу?";
 
         //dur = Jake sully, Steve rogers, Dr.Bruce banner, Sam Wilson, Spider-MAn in symbiote suite
         string[] Hariult1 = { "Tanjiro", "Gintoki", "All might", "Luffy", "Sai" };
