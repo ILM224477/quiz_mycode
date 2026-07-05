@@ -22,7 +22,7 @@ namespace MOVIEEQUIZZZ
         string[] Hariult1 = { "BubbleGum", "Garnet", "Raven", "Nicole", "Mordicai" };
         string[] Hariult2 = { "Jake", "Steven", "Flash", "Gumball", "Benson" };
         string[] Hariult3 = { "Fin", "Craig", "Robin", "Anais", "Rigby" };
-        string[] Hariult4 = { "Marceline", "Lapus", "Starfire", "Darwin", "Skips" };
+        string[] Hariult4 = { "Marceline", "Lapis", "Starfire", "Darwin", "Skips" };
 
         string[] AsuultZurag =
         {
